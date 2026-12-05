@@ -1,0 +1,330 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #202124;
+}
+
+/* Header Styles */
+header {
+    background-color: #202124;
+    width: 100%;
+    padding: 10px 39px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Logo */
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+/* Hamburger Button */
+.menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: #F47721;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+/* Navigation Menu */
+nav {
+    display: block;
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100vh;
+    background-color: #202124;
+    padding: 80px 25px 25px;
+    z-index: 1000;
+    transition: right 0.4s ease;
+}
+
+/* Show Menu */
+nav.active {
+    right: 0;
+}
+
+/* Navigation Links */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+nav a {
+    color: #F47721;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+}
+
+/* Hero Section */
+#hero-section {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Background Video */
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    z-index: 0;
+    display: block;
+}
+
+/* Hero Content */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+    margin-left: 5%;
+    max-width: 950px;
+    padding: 0;
+    background: transparent;
+    height: auto;
+    overflow: visible;
+}
+
+/* Main Heading */
+.hero-title {
+    font-size: 45px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Subtitle */
+.hero-subtitle {
+    font-size: 25px;
+    font-weight: 700;
+    color: #F47721;
+    margin: 15px 0;
+}
+
+/* Description */
+.hero-description {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #FFFFFF;
+    max-width: 750px;
+    margin-bottom: 25px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Button */
+.hero-button {
+    background-color: #F47721;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+/* About Us Section */
+.about-us {
+    padding: 60px 5%;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+/* About Us Main Heading */
+.about-us h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    text-shadow: 2px 1px 1px #202124;;
+    color: #F47721;
+    margin-bottom: 20px;
+}
+
+/* About Us Subheadings */
+.about-us h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #F47721;
+    margin-bottom: 20px;
+}
+
+/* About Us Paragraph */
+.about-us p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #202124;;
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+
+.about-button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #FFFFFF;
+    color: #F47721;
+    padding: 12px 25px;
+    border: 2px solid #F47721;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.about-button:hover {
+    background-color: #F47721;
+    color: #FFFFFF;
+}
+
+
+
+/* Featured Cars Section */
+.featured-collection {
+    padding: 60px 5%;
+    background-color: #202124;
+}
+
+/* Section Heading */
+.featured-collection .heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.featured-collection .heading h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+    color: #F47721;
+}
+
+/* Cars Grid */
+.featured-collection ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual Car Card */
+.car-card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Car Image */
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Car Information */
+.car-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.car-info h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #202124;
+    margin-bottom: 12px;
+}
+
+/* Car Price */
+.car-price {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #F47721;
+    margin-bottom: 18px;
+}
+
+/* View Details Button */
+.car-button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #F47721;
+    color: #FFFFFF;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.car-button:hover {
+    background-color: #202124;
+    color: #FFFFFF;
+}
+
+/* Tablet Screen */
+@media (max-width: 900px) {
+    .featured-collection ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+    .featured-collection ul {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-collection .heading h1 {
+        font-size: 28px;
+    }
+
+    .car-card img {
+        height: 200px;
+    }
+}
